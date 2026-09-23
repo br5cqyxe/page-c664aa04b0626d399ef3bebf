@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "70539dcfafe361a2c5d2b3eb",
+  "owner": "br5cqyxe",
+  "repo": "page-c664aa04b0626d399ef3bebf",
+  "title": "幻世加速器",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c664aa04b0626d399ef3bebf",
+      "a": "幻世加速器",
+      "b": "机场官网线路发布页",
+      "entity": "幻世加速器",
+      "brand": "幻世加速器",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f9309df1a30b5fe0a1cd453c1bfca1aeca4a710f1982b297767627ff92787365",
+      "content": {
+        "primary_entity": "幻世加速器",
+        "keyword1": "幻世加速器",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，面向需要稳定跨境访问的用户提供多档订阅方案。基础版每月 15 元含 100GB 流量，旗舰版每月 35 元含 300GB 流量并支持 5 台设备，团队版每月 85 元含 1000GB 流量可 20 台设备同时在线。所有套餐均支持按月或按年计费，年付更划算。用户可根据设备数量与流量需求选择合适的版本，配置对应客户端后即可使用。",
+          "AI_HERO_SUBTITLE": "多档订阅 灵活选择",
+          "AI_HERO_INTRO": "幻世加速器提供基础版、旗舰版与团队版三档订阅，覆盖个人轻量使用到团队多设备场景。流量从每月 100GB 到 1000GB 不等，设备数从 3 台到 20 台，按年付费可节省费用。",
+          "AI_VISUAL_TITLE": "幻世加速器 套餐一览",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同流量需求",
+          "AI_HIGHLIGHT_2": "按年付费更实惠",
+          "AI_HIGHLIGHT_3": "多设备同时在线支持",
+          "AI_FEATURES_TITLE": "套餐与设备选择",
+          "AI_FEATURES_INTRO": "根据日常流量与在线设备数量挑选版本，避免资源浪费或不够用。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_1": "基础版 100GB 适合轻度浏览，旗舰版 300GB 满足日常影音，团队版 1000GB 应对多人共享。",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按家中或团队同时在线设备数量决定。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_FEATURE_TEXT_3": "所有套餐支持月付与年付，年付价格约为月付的十个月费用，长期使用更划算。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "幻世加速器订阅可在多种常见客户端中导入使用，选择与你设备系统匹配的客户端，并参考其文档完成配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数和线路类型上有差异，可按需选择：",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "挑选套餐、核对设备与客户端要求、导入订阅链接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据每月流量需求和同时在线设备数，从基础版、旗舰版或团队版中挑选合适的一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认你的设备系统与所选客户端是否匹配，阅读对应客户端的系统要求说明。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "获取订阅链接后，依照所选客户端的文档导入订阅，即可开始使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "幻世加速器支持哪些设备？",
+          "AI_FAQ_ANSWER_1": "套餐支持多台设备同时在线，具体可在 Windows、macOS、iOS、Android 等系统的常见客户端中导入订阅使用，请参考对应客户端文档确认兼容性。",
+          "AI_FAQ_QUESTION_2": "如何导入订阅？",
+          "AI_FAQ_ANSWER_2": "获取订阅链接后，打开你选择的客户端，在订阅管理或配置导入处粘贴链接并更新，即可拉取节点信息。不同客户端操作略有差异，请以其文档为准。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付按月扣费，年付一次性支付全年费用。以基础版为例，月付 15 元，年付 150 元，相当于节省两个月费用。",
+          "AI_FAQ_QUESTION_4": "流量用完了怎么办？",
+          "AI_FAQ_ANSWER_4": "当月流量用尽后可等待下月重置，或升级到更高档位套餐。旗舰版和团队版提供更多流量，适合用量较大的用户。",
+          "AI_FAQ_QUESTION_5": "可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_5": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。超出限制时部分设备可能无法连接，建议按设备数量选择套餐。",
+          "AI_CLOSING_TITLE": "选对套餐 畅快连接",
+          "AI_CLOSING_TEXT": "根据设备与流量需求挑选合适的幻世加速器套餐，按文档配置后即可开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ablck.cn",
+    "host": "ablck.cn"
+  },
+  "file_hashes": {
+    "index.html": "b99c8d2f6e7c157be777e146e2e4b016076c7f3b9e65aec8edf51a585032b3ae",
+    "sitemap.xml": "8ac083927376014b768d4e193c6f437619bd373df36d4f41211442c18d205502",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "33c96c6de6ba831ec550b5acb8ada337f24275976c655715386d5d3fb48410f2",
+    "robots.txt": "a47453552ace9392ea69f9899fb15035f2f8467a6b4df87af55b5821a9497712",
+    "5b54acb5220e82e6eac2bb84ab23de78.txt": "25d38cfb8e2500fd0c12fd6a7798a146739538cda0eeeaa12cd99fd2c5452bbe"
+  },
+  "revision": "ed0535f199d0fbb69f056fee5f2f1cf525b6b072c453ac0e68d5e80768790b15"
+}
